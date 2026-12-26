@@ -1,0 +1,655 @@
+{
+  "ok": true,
+  "asof": "2026-12-23 14:20:00-05:00",
+  "price": 732.52,
+  "timeframes": [
+    {
+      "label": "Primary",
+      "tf": "1D",
+      "weight": 3.0,
+      "bars": 1285,
+      "limited_history": false,
+      "direction": "RANGE",
+      "pattern": "lower highs but higher lows (price is coiling, a breakout is coming)",
+      "state": "coiling",
+      "swing_high": 741.24,
+      "swing_low": 687.78,
+      "prev_swing_high": 763.01,
+      "prev_swing_low": 686.75,
+      "invalidation": null,
+      "ema_state": "mixed"
+    },
+    {
+      "label": "Secondary",
+      "tf": "1h",
+      "weight": 2.0,
+      "bars": 8963,
+      "limited_history": false,
+      "direction": "RANGE",
+      "pattern": "lower highs but higher lows (price is coiling, a breakout is coming)",
+      "state": "coiling",
+      "swing_high": 732.035,
+      "swing_low": 724.58,
+      "prev_swing_high": 733.41,
+      "prev_swing_low": 714.71,
+      "invalidation": null,
+      "ema_state": "bullish (price above rising averages)"
+    },
+    {
+      "label": "Intermediate",
+      "tf": "15m",
+      "weight": 1.5,
+      "bars": 33294,
+      "limited_history": false,
+      "direction": "UP",
+      "pattern": "higher highs and higher lows",
+      "state": "intact",
+      "swing_high": 731.55,
+      "swing_low": 726.86,
+      "prev_swing_high": 728.61,
+      "prev_swing_low": 724.58,
+      "invalidation": 726.86,
+      "ema_state": "bullish (price above rising averages)"
+    },
+    {
+      "label": "Minor",
+      "tf": "5m",
+      "weight": 1.0,
+      "bars": 99853,
+      "limited_history": false,
+      "direction": "UP",
+      "pattern": "higher highs and higher lows",
+      "state": "intact",
+      "swing_high": 733.05,
+      "swing_low": 729.34,
+      "prev_swing_high": 731.95,
+      "prev_swing_low": 728.17,
+      "invalidation": 729.34,
+      "ema_state": "bullish (price above rising averages)"
+    }
+  ],
+  "alignment": {
+    "score": 0.33,
+    "kind": "MIXED",
+    "text": "No clear trend across the scales (range or transition). Levels matter more than trend here.",
+    "bias": "UP"
+  },
+  "zones": [
+    {
+      "low": 758.6269486578791,
+      "high": 758.8680513421209,
+      "mid": 758.7475,
+      "role": "resistance",
+      "former": "was support, now resistance (role reversal)",
+      "touches": 2,
+      "tfs": [
+        "1D"
+      ],
+      "labels": [
+        "Primary"
+      ],
+      "score": 5.1,
+      "strength": "Moderate",
+      "dist_atr": 29.66,
+      "dist_pct": 3.58,
+      "age_days": 61.6,
+      "last_touch": "2026-10-23 00:00:00-04:00"
+    },
+    {
+      "low": 750.3269486578791,
+      "high": 750.4330513421208,
+      "mid": 750.38,
+      "role": "resistance",
+      "former": null,
+      "touches": 1,
+      "tfs": [
+        "1D"
+      ],
+      "labels": [
+        "Primary"
+      ],
+      "score": 2.55,
+      "strength": "Weak",
+      "dist_atr": 20.2,
+      "dist_pct": 2.44,
+      "age_days": 54.6,
+      "last_touch": "2026-10-30 00:00:00-04:00"
+    },
+    {
+      "low": 741.1869486578792,
+      "high": 741.2930513421209,
+      "mid": 741.24,
+      "role": "resistance",
+      "former": null,
+      "touches": 1,
+      "tfs": [
+        "1D"
+      ],
+      "labels": [
+        "Primary"
+      ],
+      "score": 3.0,
+      "strength": "Moderate",
+      "dist_atr": 9.86,
+      "dist_pct": 1.19,
+      "age_days": 21.6,
+      "last_touch": "2026-12-02 00:00:00-05:00"
+    },
+    {
+      "low": 732.6969486578791,
+      "high": 733.4630513421208,
+      "mid": 733.1833333333333,
+      "role": "resistance",
+      "former": null,
+      "touches": 5,
+      "tfs": [
+        "15m",
+        "1D",
+        "1W",
+        "1h",
+        "5m"
+      ],
+      "labels": [
+        "Intermediate",
+        "Minor",
+        "Primary",
+        "Secondary",
+        "prior 7-day high"
+      ],
+      "score": 10.5,
+      "strength": "Strong",
+      "dist_atr": 0.75,
+      "dist_pct": 0.09,
+      "age_days": 0.0,
+      "last_touch": "2026-12-23 13:55:00-05:00"
+    },
+    {
+      "low": 731.8969486578792,
+      "high": 732.0880513421208,
+      "mid": 732.0066666666667,
+      "role": "support",
+      "former": "was resistance, now support (role reversal)",
+      "touches": 3,
+      "tfs": [
+        "15m",
+        "1h",
+        "5m"
+      ],
+      "labels": [
+        "Intermediate",
+        "Minor",
+        "Secondary"
+      ],
+      "score": 4.5,
+      "strength": "Moderate",
+      "dist_atr": 0.58,
+      "dist_pct": 0.07,
+      "age_days": 0.1,
+      "last_touch": "2026-12-23 12:45:00-05:00"
+    },
+    {
+      "low": 731.4969486578791,
+      "high": 731.6030513421208,
+      "mid": 731.55,
+      "role": "support",
+      "former": "was resistance, now support (role reversal)",
+      "touches": 2,
+      "tfs": [
+        "15m",
+        "5m"
+      ],
+      "labels": [
+        "Intermediate",
+        "Minor"
+      ],
+      "score": 2.5,
+      "strength": "Weak",
+      "dist_atr": 1.1,
+      "dist_pct": 0.13,
+      "age_days": 0.2,
+      "last_touch": "2026-12-23 09:40:00-05:00"
+    },
+    {
+      "low": 731.1369486578792,
+      "high": 731.2430513421209,
+      "mid": 731.19,
+      "role": "support",
+      "former": null,
+      "touches": 1,
+      "tfs": [
+        "15m"
+      ],
+      "labels": [
+        "Intermediate"
+      ],
+      "score": 1.5,
+      "strength": "Weak",
+      "dist_atr": 1.5,
+      "dist_pct": 0.18,
+      "age_days": 2.1,
+      "last_touch": "2026-12-21 12:45:00-05:00"
+    },
+    {
+      "low": 729.8419486578791,
+      "high": 730.0780513421208,
+      "mid": 729.9733333333334,
+      "role": "support",
+      "former": null,
+      "touches": 2,
+      "tfs": [
+        "15m",
+        "5m"
+      ],
+      "labels": [
+        "Intermediate",
+        "Minor",
+        "round number"
+      ],
+      "score": 2.9,
+      "strength": "Weak",
+      "dist_atr": 2.88,
+      "dist_pct": 0.35,
+      "age_days": 0.1,
+      "last_touch": "2026-12-23 10:45:00-05:00"
+    }
+  ],
+  "nearest_support": {
+    "low": 731.8969486578792,
+    "high": 732.0880513421208,
+    "mid": 732.0066666666667,
+    "role": "support",
+    "former": "was resistance, now support (role reversal)",
+    "touches": 3,
+    "tfs": [
+      "15m",
+      "1h",
+      "5m"
+    ],
+    "labels": [
+      "Intermediate",
+      "Minor",
+      "Secondary"
+    ],
+    "score": 4.5,
+    "strength": "Moderate",
+    "dist_atr": 0.58,
+    "dist_pct": 0.07,
+    "age_days": 0.1,
+    "last_touch": "2026-12-23 12:45:00-05:00"
+  },
+  "nearest_resistance": {
+    "low": 732.6969486578791,
+    "high": 733.4630513421208,
+    "mid": 733.1833333333333,
+    "role": "resistance",
+    "former": null,
+    "touches": 5,
+    "tfs": [
+      "15m",
+      "1D",
+      "1W",
+      "1h",
+      "5m"
+    ],
+    "labels": [
+      "Intermediate",
+      "Minor",
+      "Primary",
+      "Secondary",
+      "prior 7-day high"
+    ],
+    "score": 10.5,
+    "strength": "Strong",
+    "dist_atr": 0.75,
+    "dist_pct": 0.09,
+    "age_days": 0.0,
+    "last_touch": "2026-12-23 13:55:00-05:00"
+  },
+  "trendlines": [
+    {
+      "tf": "1D",
+      "kind": "support",
+      "t1": "2026-11-20 00:00:00-05:00",
+      "p1": 686.75,
+      "t2": "2026-12-16 00:00:00-05:00",
+      "p2": 687.78,
+      "t_now": "2026-12-22 00:00:00-05:00",
+      "p_now": 688.0223529411765,
+      "touches": 2,
+      "broken": false,
+      "note": "rising support line",
+      "scale": "Primary"
+    },
+    {
+      "tf": "1D",
+      "kind": "resistance",
+      "t1": "2026-11-12 00:00:00-05:00",
+      "p1": 763.01,
+      "t2": "2026-12-02 00:00:00-05:00",
+      "p2": 741.24,
+      "t_now": "2026-12-22 00:00:00-05:00",
+      "p_now": 717.7953846153846,
+      "touches": 2,
+      "broken": true,
+      "note": "falling resistance line",
+      "scale": "Primary"
+    },
+    {
+      "tf": "1h",
+      "kind": "support",
+      "t1": "2026-12-18 09:30:00-05:00",
+      "p1": 714.71,
+      "t2": "2026-12-22 12:30:00-05:00",
+      "p2": 724.58,
+      "t_now": "2026-12-23 12:30:00-05:00",
+      "p_now": 728.6441176470589,
+      "touches": 2,
+      "broken": false,
+      "note": "rising support line",
+      "scale": "Secondary"
+    },
+    {
+      "tf": "1h",
+      "kind": "resistance",
+      "t1": "2026-12-21 09:30:00-05:00",
+      "p1": 733.41,
+      "t2": "2026-12-21 15:30:00-05:00",
+      "p2": 732.035,
+      "t_now": "2026-12-23 12:30:00-05:00",
+      "p_now": 729.5141666666666,
+      "touches": 2,
+      "broken": true,
+      "note": "falling resistance line",
+      "scale": "Secondary"
+    },
+    {
+      "tf": "15m",
+      "kind": "support",
+      "t1": "2026-12-22 12:30:00-05:00",
+      "p1": 724.58,
+      "t2": "2026-12-22 15:00:00-05:00",
+      "p2": 726.86,
+      "t_now": "2026-12-23 14:00:00-05:00",
+      "p_now": 731.876,
+      "touches": 2,
+      "broken": false,
+      "note": "rising support line",
+      "scale": "Intermediate"
+    },
+    {
+      "tf": "5m",
+      "kind": "support",
+      "t1": "2026-12-23 10:20:00-05:00",
+      "p1": 728.17,
+      "t2": "2026-12-23 11:50:00-05:00",
+      "p2": 729.34,
+      "t_now": "2026-12-23 14:15:00-05:00",
+      "p_now": 731.2250000000001,
+      "touches": 2,
+      "broken": false,
+      "note": "rising support line",
+      "scale": "Minor"
+    }
+  ],
+  "pivots": {
+    "Primary": [
+      {
+        "time": "2026-10-06 00:00:00-04:00",
+        "price": 781.59,
+        "kind": "H"
+      },
+      {
+        "time": "2026-10-16 00:00:00-04:00",
+        "price": 760.65,
+        "kind": "L"
+      },
+      {
+        "time": "2026-10-21 00:00:00-04:00",
+        "price": 774.405,
+        "kind": "H"
+      },
+      {
+        "time": "2026-10-23 00:00:00-04:00",
+        "price": 758.68,
+        "kind": "L"
+      },
+      {
+        "time": "2026-10-28 00:00:00-04:00",
+        "price": 773.33,
+        "kind": "H"
+      },
+      {
+        "time": "2026-10-30 00:00:00-04:00",
+        "price": 750.38,
+        "kind": "L"
+      },
+      {
+        "time": "2026-11-04 00:00:00-05:00",
+        "price": 769.19,
+        "kind": "H"
+      },
+      {
+        "time": "2026-11-05 00:00:00-05:00",
+        "price": 732.75,
+        "kind": "L"
+      },
+      {
+        "time": "2026-11-12 00:00:00-05:00",
+        "price": 763.01,
+        "kind": "H"
+      },
+      {
+        "time": "2026-11-20 00:00:00-05:00",
+        "price": 686.75,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-02 00:00:00-05:00",
+        "price": 741.24,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-16 00:00:00-05:00",
+        "price": 687.78,
+        "kind": "L"
+      }
+    ],
+    "Secondary": [
+      {
+        "time": "2026-12-09 09:30:00-05:00",
+        "price": 727.57,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-09 09:30:00-05:00",
+        "price": 722.02,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-10 09:30:00-05:00",
+        "price": 725.58,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-11 09:30:00-05:00",
+        "price": 701.865,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-11 11:30:00-05:00",
+        "price": 711.37,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-14 09:30:00-05:00",
+        "price": 711.58,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-16 10:30:00-05:00",
+        "price": 687.78,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-18 09:30:00-05:00",
+        "price": 714.71,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-18 11:30:00-05:00",
+        "price": 728.43,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-21 09:30:00-05:00",
+        "price": 733.41,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-21 15:30:00-05:00",
+        "price": 732.035,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-22 12:30:00-05:00",
+        "price": 724.58,
+        "kind": "L"
+      }
+    ],
+    "Intermediate": [
+      {
+        "time": "2026-12-18 15:45:00-05:00",
+        "price": 725.79,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-21 09:30:00-05:00",
+        "price": 733.41,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-21 10:45:00-05:00",
+        "price": 733.07,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-21 12:00:00-05:00",
+        "price": 728.35,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-21 12:45:00-05:00",
+        "price": 731.19,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-21 14:00:00-05:00",
+        "price": 730.025,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-21 15:45:00-05:00",
+        "price": 732.035,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-22 10:00:00-05:00",
+        "price": 725.895,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-22 12:30:00-05:00",
+        "price": 724.58,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-22 13:45:00-05:00",
+        "price": 728.61,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-22 15:00:00-05:00",
+        "price": 726.86,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-23 09:30:00-05:00",
+        "price": 731.55,
+        "kind": "H"
+      }
+    ],
+    "Minor": [
+      {
+        "time": "2026-12-22 12:30:00-05:00",
+        "price": 724.58,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-22 13:45:00-05:00",
+        "price": 728.61,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-22 14:25:00-05:00",
+        "price": 727.12,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-22 14:35:00-05:00",
+        "price": 727.805,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-22 15:10:00-05:00",
+        "price": 726.86,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-23 09:30:00-05:00",
+        "price": 726.94,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-23 09:40:00-05:00",
+        "price": 731.55,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-23 10:20:00-05:00",
+        "price": 728.17,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-23 10:45:00-05:00",
+        "price": 729.895,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-23 11:50:00-05:00",
+        "price": 729.34,
+        "kind": "L"
+      },
+      {
+        "time": "2026-12-23 12:45:00-05:00",
+        "price": 731.95,
+        "kind": "H"
+      },
+      {
+        "time": "2026-12-23 13:55:00-05:00",
+        "price": 733.05,
+        "kind": "H"
+      }
+    ]
+  },
+  "reading": [
+    "No clear trend across the scales (range or transition). Levels matter more than trend here.",
+    "Nearest support: 732.007 (moderate, 3 touches, 0.58 ATR away); was resistance, now support (role reversal).",
+    "Nearest resistance: 733.183 (strong, 5 touches, 0.75 ATR away).",
+    "The 1D chart is coiling (lower highs, higher lows); a break of either side usually starts a move.",
+    "The 1h chart is coiling (lower highs, higher lows); a break of either side usually starts a move.",
+    "Price has broken the 1D falling resistance line (it was touched 2 times).",
+    "Price has broken the 1h falling resistance line (it was touched 2 times)."
+  ],
+  "notes": [],
+  "atr_ref": 0.884189
+}

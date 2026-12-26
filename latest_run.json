@@ -1,0 +1,13 @@
+{
+  "plan": {
+    "decision": "NO TRADE",
+    "timestamp": "2026-12-25 14:07:24.303521-05:00",
+    "failed_requirements": [
+      {
+        "requirement": "market open",
+        "detail": "market is closed"
+      }
+    ],
+    "re_evaluate_when": "next regular session"
+  }
+}
