@@ -1,0 +1,11 @@
+{
+  "ts": "2027-01-01 21:12:15.800383-05:00",
+  "ok": true,
+  "before": 100227,
+  "after": 100227,
+  "added": 0,
+  "source": "alpaca_iex",
+  "fetched_rows": 3127,
+  "quality": "OK",
+  "history_days": 1291
+}
